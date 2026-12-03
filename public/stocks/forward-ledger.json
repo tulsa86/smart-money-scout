@@ -483,5 +483,20 @@
     "spyClose": 732.13,
     "recordedAt": "2026-12-01T11:05:36.013Z",
     "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
+  },
+  {
+    "schemaVersion": 1,
+    "day": "2026-12-03",
+    "status": "NO_CANDIDATE",
+    "strategy": "prior-session-momentum-v1",
+    "feed": "Alpaca IEX 5m",
+    "startingCashCents": 106520,
+    "pnlCents": 0,
+    "endingCashCents": 106520,
+    "selectedTicker": "NONE",
+    "trades": [],
+    "spyClose": 739.03,
+    "recordedAt": "2026-12-03T21:42:35.472Z",
+    "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
   }
 ]
