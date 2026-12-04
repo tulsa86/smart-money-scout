@@ -2,7 +2,7 @@
   "source": "Alpaca IEX",
   "feed": "iex",
   "timeframe": "5Min",
-  "fetchedAt": "2026-12-03T21:42:31.799Z",
+  "fetchedAt": "2026-12-04T11:11:22.948Z",
   "symbols": [
     {
       "symbol": "SPY",
