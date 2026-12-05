@@ -498,5 +498,31 @@
     "spyClose": 739.03,
     "recordedAt": "2026-12-03T21:42:35.472Z",
     "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
+  },
+  {
+    "schemaVersion": 1,
+    "day": "2026-12-04",
+    "status": "TRADE_EXECUTED",
+    "strategy": "prior-session-momentum-v1",
+    "feed": "Alpaca IEX 5m",
+    "startingCashCents": 106520,
+    "pnlCents": -1090,
+    "endingCashCents": 105430,
+    "selectedTicker": "AMD",
+    "trades": [
+      {
+        "entryTime": "2026-12-04T19:40:00Z",
+        "exitTime": "2026-12-04T20:55:00Z",
+        "entryPrice": 455.897835,
+        "exitPrice": 450.449663,
+        "shares": 2,
+        "netPnl": -10.896345,
+        "reason": "session-end",
+        "strategy": "breakout"
+      }
+    ],
+    "spyClose": 728.16,
+    "recordedAt": "2026-12-05T03:44:40.836Z",
+    "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
   }
 ]
