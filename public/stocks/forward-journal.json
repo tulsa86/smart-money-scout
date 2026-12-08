@@ -535,5 +535,20 @@
     "fixedSizeCumulativePnl": 54.3,
     "fixedSizeIllustrativeBalance": 1054.3,
     "spyReturnSinceAnchorPct": -4.8437
+  },
+  {
+    "day": "2026-12-07",
+    "spyClose": 721.09,
+    "source": "Alpaca IEX five-minute candles",
+    "mode": "prior-session-momentum",
+    "symbol": "NONE",
+    "decision": "no-eligible-stock",
+    "note": "No eligible candidate using previous-session data",
+    "trades": [],
+    "pnl": 0,
+    "limitations": "Research-only replay; no orders. IEX volume is not consolidated. Rolling-window cash and PnL are not cumulative forward returns.",
+    "fixedSizeCumulativePnl": 54.3,
+    "fixedSizeIllustrativeBalance": 1054.3,
+    "spyReturnSinceAnchorPct": -5.7676
   }
 ]
