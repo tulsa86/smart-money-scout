@@ -539,5 +539,31 @@
     "spyClose": 721.09,
     "recordedAt": "2026-12-08T07:49:53.480Z",
     "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
+  },
+  {
+    "schemaVersion": 1,
+    "day": "2026-12-08",
+    "status": "TRADE_EXECUTED",
+    "strategy": "prior-session-momentum-v1",
+    "feed": "Alpaca IEX 5m",
+    "startingCashCents": 105430,
+    "pnlCents": -1893,
+    "endingCashCents": 103537,
+    "selectedTicker": "NVDA",
+    "trades": [
+      {
+        "entryTime": "2026-12-08T14:35:00Z",
+        "exitTime": "2026-12-08T16:00:00Z",
+        "entryPrice": 131.96595,
+        "exitPrice": 129.261968,
+        "shares": 7,
+        "netPnl": -18.927876,
+        "reason": "stop",
+        "strategy": "breakout"
+      }
+    ],
+    "spyClose": 724.57,
+    "recordedAt": "2026-12-09T06:58:24.167Z",
+    "limitations": "End-of-session retrospective candle evaluation; simulated only, no live orders."
   }
 ]
