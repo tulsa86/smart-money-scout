@@ -1,14 +1,14 @@
 {
   "mode": "Prospective simulated account, continuous whole-cent cash ledger; no real orders",
   "firstSession": "2026-10-26",
-  "lastSession": "2026-12-10",
-  "sessions": 29,
+  "lastSession": "2026-12-11",
+  "sessions": 30,
   "simulatedTrades": 16,
-  "noTradeSessions": 16,
+  "noTradeSessions": 17,
   "winRatePct": 43.75,
   "cumulativePnl": 18.28,
   "illustrativeBalance": 1018.28,
-  "spyCloseToCloseReturnPct": -8.07,
+  "spyCloseToCloseReturnPct": -7.824,
   "spyBenchmarkStart": "2026-10-26",
   "limitations": "Simulation uses completed market data after the session, not live orders. SPY comparison is price-only, not a matched total-return investment. Missed sessions are not backfilled as prospective."
 }
