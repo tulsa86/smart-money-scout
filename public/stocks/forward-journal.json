@@ -632,5 +632,31 @@
     "fixedSizeCumulativePnl": 18.28,
     "fixedSizeIllustrativeBalance": 1018.28,
     "spyReturnSinceAnchorPct": -7.8245
+  },
+  {
+    "day": "2026-12-15",
+    "spyClose": 688.52,
+    "source": "Alpaca IEX five-minute candles",
+    "mode": "prior-session-momentum",
+    "symbol": "TSLA",
+    "decision": "simulated-trade",
+    "note": "Prior-session momentum selection; historical replay",
+    "trades": [
+      {
+        "entryTime": "2026-12-15T14:35:00Z",
+        "exitTime": "2026-12-15T18:40:00Z",
+        "entryPrice": 373.391603,
+        "exitPrice": 365.740809,
+        "shares": 2,
+        "netPnl": -15.301588,
+        "reason": "stop",
+        "strategy": "breakout"
+      }
+    ],
+    "pnl": -15.3,
+    "limitations": "Research-only replay; no orders. IEX volume is not consolidated. Rolling-window cash and PnL are not cumulative forward returns.",
+    "fixedSizeCumulativePnl": 2.98,
+    "fixedSizeIllustrativeBalance": 1002.98,
+    "spyReturnSinceAnchorPct": -10.0238
   }
 ]
