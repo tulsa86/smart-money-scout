@@ -673,5 +673,31 @@
     "fixedSizeCumulativePnl": 2.98,
     "fixedSizeIllustrativeBalance": 1002.98,
     "spyReturnSinceAnchorPct": -9.032
+  },
+  {
+    "day": "2026-12-17",
+    "spyClose": 719.07,
+    "source": "Alpaca IEX five-minute candles",
+    "mode": "prior-session-momentum",
+    "symbol": "AMD",
+    "decision": "simulated-trade",
+    "note": "Prior-session momentum selection; historical replay",
+    "trades": [
+      {
+        "entryTime": "2026-12-17T14:35:00Z",
+        "exitTime": "2026-12-17T19:55:00Z",
+        "entryPrice": 483.56166,
+        "exitPrice": 502.652674,
+        "shares": 1,
+        "netPnl": 19.091014,
+        "reason": "target",
+        "strategy": "breakout"
+      }
+    ],
+    "pnl": 19.09,
+    "limitations": "Research-only replay; no orders. IEX volume is not consolidated. Rolling-window cash and PnL are not cumulative forward returns.",
+    "fixedSizeCumulativePnl": 22.07,
+    "fixedSizeIllustrativeBalance": 1022.07,
+    "spyReturnSinceAnchorPct": -6.0316
   }
 ]

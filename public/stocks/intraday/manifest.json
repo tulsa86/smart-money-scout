@@ -2,37 +2,37 @@
   "source": "Alpaca IEX",
   "feed": "iex",
   "timeframe": "5Min",
-  "fetchedAt": "2026-12-17T02:40:34.786Z",
+  "fetchedAt": "2026-12-18T01:39:19.372Z",
   "symbols": [
     {
       "symbol": "SPY",
-      "bars": 1057,
+      "bars": 1135,
       "first": "2026-11-27T14:30:00Z",
-      "last": "2026-12-16T20:55:00Z"
+      "last": "2026-12-17T20:55:00Z"
     },
     {
       "symbol": "QQQ",
-      "bars": 1056,
+      "bars": 1134,
       "first": "2026-11-27T14:30:00Z",
-      "last": "2026-12-16T20:55:00Z"
+      "last": "2026-12-17T20:55:00Z"
     },
     {
       "symbol": "NVDA",
-      "bars": 1058,
+      "bars": 1136,
       "first": "2026-11-27T14:30:00Z",
-      "last": "2026-12-16T20:55:00Z"
+      "last": "2026-12-17T20:55:00Z"
     },
     {
       "symbol": "AMD",
-      "bars": 1059,
+      "bars": 1137,
       "first": "2026-11-27T14:30:00Z",
-      "last": "2026-12-16T20:55:00Z"
+      "last": "2026-12-17T20:55:00Z"
     },
     {
       "symbol": "TSLA",
-      "bars": 1060,
+      "bars": 1138,
       "first": "2026-11-27T14:30:00Z",
-      "last": "2026-12-16T20:55:00Z"
+      "last": "2026-12-17T20:55:00Z"
     }
   ],
   "limitations": "Single-exchange volume, not consolidated US market. Historical simulation only."
